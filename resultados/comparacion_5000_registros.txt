@@ -1,0 +1,14 @@
+Comparación con 5000 registros (dataset_5000_duplicados.xlsx)
+Tipo     Algoritmo                        Tiempo (s)  Correcto
+--------------------------------------------------------------
+interno  Burbuja (Bubble Sort)              1.277346  sí
+interno  Selección (Selection Sort)         0.545949  sí
+interno  Inserción (Insertion Sort)         0.590820  sí
+interno  Shell Sort                         0.016102  sí
+interno  Quick Sort                         0.007420  sí
+interno  Heap Sort                          0.014770  sí
+interno  Radix Sort                         0.003661  sí
+externo  Mezcla directa                     0.169641  sí
+externo  Mezcla equilibrada natural         0.118899  sí
+--------------------------------------------------------------
+Más rápido: Radix Sort (0.003661 s)

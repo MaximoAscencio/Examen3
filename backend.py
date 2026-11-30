@@ -1,29 +1,5 @@
 """
-BACKEND del Sistema de Procesamiento y Ordenamiento Masivo de Datos.
-
-Aquí vive toda la lógica del programa. No hay input() ni print(): las funciones
-reciben datos y regresan resultados, y cuando algo sale mal lanzan una excepción
-(ValueError, FileNotFoundError u OSError) con un mensaje en español listo para
-mostrarse al usuario.
-
-Cualquier interfaz (consola, ventana, web) solo necesita llamar a este módulo:
-    - main.py        -> interfaz de consola
-    - (frontend)     -> interfaz gráfica
-
-Forma más fácil de usarlo: la clase Sesion, que recuerda el archivo cargado y
-el estado de los datos.
-
-    from backend import Sesion
-
-    s = Sesion()
-    s.cargar("datos/dataset_1000_duplicados.txt")
-    r = s.ordenar("interno", "quick", ascendente=True)
-    print(r["segundos"], s.primeros(), s.ultimos(), s.total)
-    b = s.buscar("binaria", 4521)
-    print(b["posicion"])           # -1 si no existe; empieza en 0
-    s.exportar("xlsx", "mis_datos_ordenados")
-
-Reglas del examen: no se usan los métodos de ordenamiento automáticos de Python.
+BACKEND del Sistema de Procesamiento y Ordenamiento Masivo de Datos.    
 """
 
 import os
@@ -99,8 +75,6 @@ def _asegurar_carpeta_resultados():
 # ----------------------------------------------------------------------
 
 def cargar(ruta):
-    """Lee un TXT o XLSX. Regresa (datos, cantidad_de_valores_ignorados).
-    Lanza FileNotFoundError, ValueError u OSError si no se puede leer."""
     datos, invalidas = archivos.cargar_archivo(ruta)
     if not datos:
         raise ValueError("El archivo no contiene números enteros válidos.")

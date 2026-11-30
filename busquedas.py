@@ -1,13 +1,16 @@
 """
 Librería de BÚSQUEDAS: secuencial, binaria y hash.
 
-Todas trabajan con listas de números enteros y regresan posiciones que
-empiezan en 0 (-1 significa "no encontrado").
+Origen de los algoritmos (reutilización de las librerías del equipo):
+  - Secuencial: misma lógica de la ADA4 (ADA4_Busqueda/Busqueda.py).
+  - Binaria: misma lógica de dividir a la mitad de la ADA4, pero adaptada:
+    ya no ordena la lista con funciones automáticas de Python (prohibido en
+    el examen), soporta orden ascendente/descendente y regresa la primera
+    aparición cuando hay datos repetidos.
+  - Hash: tabla propia con encadenamiento (en la ADA4 se usaba un diccionario
+    de Python y no se manejaban colisiones).
+  Se adaptaron para tener una sola interfaz común con el backend.
 
-La búsqueda binaria NO ordena la lista por su cuenta: necesita recibirla ya
-ordenada (con las librerías de ordenamiento del equipo).
-
-Reglas del examen: no se usan los métodos de ordenamiento automáticos de Python.
 """
 
 

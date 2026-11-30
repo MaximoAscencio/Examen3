@@ -1,5 +1,6 @@
 # Examen 3 — Sistema de Procesamiento y Ordenamiento Masivo de Datos
 
+
 Examen parcial de **Algoritmos de ordenamiento y búsqueda** (Estructura de Datos).
 Programa en Python que carga números desde archivos TXT o XLSX, los ordena con
 algoritmos propios (internos y externos), busca valores y exporta los resultados.
